@@ -1,0 +1,136 @@
+
+.hidden {
+    display: none;
+}
+
+.bg{
+    align-items: center;
+    justify-items: center;
+    background-image: url("../image/increible.jpg");
+    background-size: cover;
+}
+  
+h1{
+    font-size: 2.5rem; 
+    letter-spacing: 2px; 
+    color:white; 
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/*Este seria el primer nav*/
+.first-nav{
+    display: flex;
+    flex-direction: row;
+    justify-items: flex-start;
+    width: 340px;
+}
+
+.navElement{
+    background-color: red;
+    padding: 10px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px ;
+    margin-right: 5px;
+    border-top: black;
+    border-right:black ;
+    border-left: black;
+    border-width: thin;
+    border-style: solid;
+    
+}
+
+.navText{
+    color: #FFFF;
+    text-decoration: none;
+}
+
+/*para el formulario*/
+
+.formContainer{
+    background-color: ghostwhite;
+    padding: 25px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px ;
+    border-top-right-radius: 10px;
+    border-color:black;
+    border-width: thin;
+    border-style: solid;
+}
+
+#formTitle{
+    justify-items: center; /*para las x */
+}
+
+.formContent{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.btnEnviar{
+    background-color: gold;
+    color: black;
+    padding: 5px;
+    width: 50px;
+    border-radius: 5px;
+}
+
+/* Contenedor principal de la tabla */
+.table {
+    margin: 30px auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Encabezado del bloque (título "Datos Registrados") */
+.titleTable {
+    background: red;
+    color: #fff;
+    padding: 15px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+/* Contenedor de los datos */
+.dataContainer {
+    overflow-x: auto; /* Por si la tabla crece mucho */
+}
+
+/* Estilo de la tabla */
+#tablaDatos {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Encabezados de la tabla */
+#tablaDatos thead {
+    background: #f4f6f9;
+}
+
+#tablaDatos th {
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 2px solid #ddd;
+}
+
+/* Filas */
+#tablaDatos tr {
+    transition: background 0.2s ease;
+}
+
+#tablaDatos td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+    color: #555;
+}
+
+#tablaDatos tr:hover {
+    background: #f0f8ff;
+}
